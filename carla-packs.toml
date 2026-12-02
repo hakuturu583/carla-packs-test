@@ -1,13 +1,13 @@
 # carla-pack manifest for a test of PUBLIC packs stored on the Hugging Face Hub:
-# a roadgen motorway map built as a CARLA UE5.8 content pack, on a branch of
-# AutowareFoundation/carla-ue5-maps.
+# roadgen-built maps (a motorway, a Euro NCAP test track) as CARLA UE5.8 content
+# packs, on the content-packs branch of AutowareFoundation/carla-ue5-maps.
 schema = 1
 
 [storage]
 type = "huggingface"
 repo = "AutowareFoundation/carla-ue5-maps"
 repo_type = "dataset"
-revision = "content-pack/roadgen-highway"
+revision = "content-packs"
 prefix = "packs/"
 
 [[pack]]
