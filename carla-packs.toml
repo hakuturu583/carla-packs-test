@@ -95,3 +95,17 @@ description = "roadgen motorway with every HD map format inside; level at /Roadg
 
 [pack.formats]
 RoadgenHighway = ["autoware", "clipgt", "commonroad", "commonroad_map", "gpudrive", "lanelet2", "map_logic", "navmesh", "opendrive", "osm", "pointcloud", "rdshq", "roadgen_ir", "roadgen_proto", "sumo", "traffic_manager", "womd"]
+
+[[pack]]
+name = "EuroNcapTrackPack"
+version = "1.0.1"
+base_release = "carla-1.0-Linux"
+platform = "Linux"
+key = "EuroNcapTrackPack-1.0.1-carla-1.0-Linux.tar.gz"
+sha256 = "82a62a2c3ac46c53f13326d7eca229c7b410997b37a186b6aff2a506c86881d3"
+size = 9238396
+maps = ["EuroNcapTrack"]
+description = "Euro NCAP test track (CA Frontal Collisions v1.2 Fig 4.2): 1200 m straight, unsignalised 4-way junction at 800 m, 3.5 m lanes, 3 m paved shoulders, R8 corners; CARLA weather-driven sky (night tests: sun below the horizon is dark, headlights light the road, no street lights); every HD map format inside"
+
+[pack.formats]
+EuroNcapTrack = ["autoware", "clipgt", "commonroad", "commonroad_map", "gpudrive", "lanelet2", "navmesh", "opendrive", "osm", "pointcloud", "rdshq", "roadgen_ir", "roadgen_proto", "sumo", "traffic_manager", "womd"]
